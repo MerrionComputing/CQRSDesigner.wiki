@@ -27,4 +27,5 @@ You can find a more detailed explanation in [this article](https://www.codeproje
 ## Installing the designer
 
 To install the CQRS Designer you can install directly from nuget or download the .vsix file from the binaries directory
- ![install from vsix](https://github.com/MerrionComputing/CQRSDesigner/blob/master/images/install_vsix.PNG)
+ 
+![install from vsix](https://github.com/MerrionComputing/CQRSDesigner/blob/master/images/install_vsix.PNG)
